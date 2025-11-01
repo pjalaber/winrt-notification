@@ -613,7 +613,7 @@ impl Toast {
         }
 
         toast_xml.LoadXml(&HSTRING::from(format!(
-            r#"<toast {} {}>
+            r#"<toast activationType="Background" {} {}>
                 <visual>
                     <binding template="{}">
                         {}
